@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Henrique Ribas Ferreira | Portfolio • Automação com IA & Agentes de WhatsApp</title>
+  <meta name="description" content="Portfólio de Ricardo Henrique Ribas Ferreira — Programador especialista em Automação com Inteligência Artificial, n8n, APIs e Agentes de WhatsApp sob medida." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+            hand: ['Caveat', 'cursive'],
+          },
+          colors: {
+            neon: '#CCFF00',
+            neonHover: '#D8FF33',
+            obsidian: '#070708',
+            charcoal: '#0D0D0F',
+            cardDark: '#111113',
+          },
+          boxShadow: {
+            'glow-white': '0 0 38px rgba(255, 255, 255, 0.55), 0 0 80px rgba(255, 255, 255, 0.22)',
+            'glow-neon': '0 0 24px rgba(204, 255, 0, 0.35)',
+            'card-ref': '0 24px 60px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg-obsidian: #070708;
+      --neon: #CCFF00;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: #F4F4F5;
+      overflow-x: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Textura sutil de granulado (grain/noise) fiel à imagem de referência */
+    .grain-overlay {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+    }
+
+    /* Micro grid pontilhado discreto na parte inferior como na referência */
+    .subtle-dot-matrix {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* Feixe de luz radial branco/prateado vindo do topo central (sem tons azulados) */
+    .top-silver-spotlight {
+      background:
+        radial-gradient(ellipse 26% 12% at 50% 0%, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.12) 42%, transparent 78%),
+        radial-gradient(ellipse 55% 32% at 50% 0%, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+    }
+
+    /* Card escuro translúcido fiel aos cards "ABOUT ME" e "КАТЕГОРИИ УСЛУГ" da imagem */
+    .ref-card {
+      background: linear-gradient(160deg, rgba(20, 20, 22, 0.92) 0%, rgba(11, 11, 13, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Pílula escura 3D sobreposta à base esquerda da palavra "Portfolio" */
+    .hero-capsule-mask {
+      background: linear-gradient(95deg, rgba(6, 6, 7, 0.97) 0%, rgba(16, 16, 18, 0.92) 65%, rgba(28, 28, 31, 0.84) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.92), inset 0 1px 1px rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Brilho intenso no círculo da impressão digital dentro da letra "o" */
+    .fingerprint-orb {
+      box-shadow:
+        0 0 28px rgba(255, 255, 255, 0.9),
+        0 0 65px rgba(255, 255, 255, 0.45),
+        0 0 110px rgba(255, 255, 255, 0.18);
+    }
+
+    /* Glow sutil na tipografia "Portfolio" */
+    .portfolio-title-glow {
+      text-shadow: 0 0 42px rgba(255, 255, 255, 0.14);
+    }
+
+    /* Caixa de seleção estilo Figma com 8 alças verde-lima neon (#CCFF00) */
+    .figma-handle {
+      width: 9px;
+      height: 9px;
+      background-color: #CCFF00;
+      position: absolute;
+      box-shadow: 0 0 10px rgba(204, 255, 0, 0.65);
+      transition: scale 0.25s var(--ease-out-expo), opacity 0.25s ease;
+      z-index: 20;
+    }
+
+    .figma-frame:hover .figma-handle {
+      scale: 1.22;
+    }
+
+    /* Animação sutil do cursor neon no canto inferior direito da capa */
+    @keyframes cursorFloat {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-5px, -5px); }
+    }
+    .cursor-neon-anim {
+      animation: cursorFloat 3s ease-in-out infinite;
+    }
+
+    /* Pulso de sinal nos diagramas de fluxo */
+    @keyframes signalPulse {
+      0% { left: 0%; opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { left: calc(100% - 6px); opacity: 0; }
+    }
+    .flow-track {
+      position: relative;
+      overflow: visible;
+    }
+    .flow-spark {
+      position: absolute;
+      top: 50%;
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background: #CCFF00;
+      box-shadow: 0 0 8px #CCFF00;
+      transform: translateY(-50%);
+      animation: signalPulse 2s linear infinite;
+    }
+
+    /* Animações suaves de entrada */
+    html [data-reveal] {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s var(--ease-out-expo), transform 0.75s var(--ease-out-expo);
+    }
+    html [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-slide {
+      animation: fadeSlide 0.3s var(--ease-out-expo);
+    }
+
+    /* Bolhas do Chat */
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .chat-pop {
+      animation: popIn 0.28s var(--ease-out-expo) forwards;
+    }
+
+    @keyframes dotBounce {
+      0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+      30% { transform: translateY(-4px); opacity: 1; }
+    }
+    .typing-dot {
+      animation: dotBounce 1.2s infinite ease-in-out;
+    }
+    .typing-dot:nth-child(2) { animation-delay: 0.15s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.3s; }
+
+    /* Custom Scrollbar Monocromática + Neon */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #070708; }
+    ::-webkit-scrollbar-thumb { background: #222226; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #CCFF00; }
+
+    select, input, textarea { color-scheme: dark; }
+    select option { background: #111113; color: #F4F4F5; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070708'/%3E%3Ctext x='50' y='68' font-size='52' font-weight='800' text-anchor='middle' fill='%23CCFF00' font-family='sans-serif'%3ERH%3C/text%3E%3C/svg%3E" />
+</head>
+<body class="subtle-dot-matrix antialiased selection:bg-neon selection:text-black relative">
+
+  <!-- Textura de granulado + feixe de luz prateado no topo central -->
+  <div class="pointer-events-none fixed inset-0 grain-overlay z-0"></div>
+  <div class="pointer-events-none absolute top-0 left-0 right-0 h-[560px] top-silver-spotlight z-0"></div>
+
+  <!-- =========================================================
+       BARRA SUPERIOR MINIMALISTA (CÍRCULOS INDICADORES + NAV)
+  ========================================================= -->
+  <header class="relative z-30 max-w-6xl mx-auto px-4 sm:px-8 pt-6 pb-2 flex items-center justify-between">
+    <!-- Dois círculos do canto superior esquerdo (um contorno, um branco sólido) -->
+    <div class="flex items-center gap-2">
+      <span class="w-3.5 h-3.5 rounded-full border border-zinc-500/80 inline-block"></span>
+      <span class="w-3.5 h-3.5 rounded-full bg-white inline-block shadow-[0_0_12px_rgba(255,255,255,0.6)]"></span>
+      <span class="hidden sm:inline-block ml-3 text-[11px] font-mono text-zinc-400 tracking-wider">
+        RICARDO.RIBAS
+      </span>
+    </div>
+
+    <!-- Navegação discreta central -->
+    <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-6 text-xs font-medium text-zinc-400 bg-zinc-950/75 border border-white/10 px-5 py-2 rounded-full backdrop-blur-md">
+      <a href="#sobre" class="hover:text-white transition-colors">Sobre Mim</a>
+      <a href="#servicos" class="hover:text-neon transition-colors">Serviços</a>
+      <a href="#projetos" class="hover:text-white transition-colors">Projetos</a>
+      <a href="#simulador" class="hover:text-neon transition-colors flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-neon animate-pulse"></span>
+        Simulador IA
+      </a>
+      <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+    </nav>
+
+    <!-- Dois círculos do canto superior direito (um branco sólido, um contorno) -->
+    <div class="flex items-center gap-2">
+      <a href="#contato" class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-bold text-black bg-neon hover:bg-neonHover px-3.5 py-1.5 rounded-full transition-all mr-2 shadow-glow-neon">
+        Orçamento
+      </a>
+      <span class="w-3.5 h-3.5 rounded-full bg-white inline-block shadow-[0_0_12px_rgba(255,255,255,0.6)]"></span>
+      <span class="w-3.5 h-3.5 rounded-full border border-zinc-500/80 inline-block"></span>
+    </div>
+  </header>
+
+  <nav aria-label="Navegação mobile" class="md:hidden relative z-30 max-w-6xl mx-auto px-4 mt-2 flex gap-2 overflow-x-auto text-[11px] font-medium text-zinc-300">
+    <a href="#sobre" class="flex-shrink-0 px-3 py-1.5 rounded-full border border-white/10 bg-zinc-950/75">Sobre</a>
+    <a href="#servicos" class="flex-shrink-0 px-3 py-1.5 rounded-full border border-white/10 bg-zinc-950/75">Serviços</a>
+    <a href="#projetos" class="flex-shrink-0 px-3 py-1.5 rounded-full border border-white/10 bg-zinc-950/75">Projetos</a>
+    <a href="#simulador" class="flex-shrink-0 px-3 py-1.5 rounded-full border border-neon/40 text-neon bg-zinc-950/75">Simulador IA</a>
+    <a href="#contato" class="flex-shrink-0 px-3 py-1.5 rounded-full bg-neon text-black font-bold">Orçamento</a>
+  </nav>
+
+  <!-- =========================================================
+       SEÇÃO 1: CAPA / HERO IDÊNTICA À IMAGEM DE REFERÊNCIA
+  ========================================================= -->
+  <section id="inicio" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 pt-10 sm:pt-14 pb-12 flex flex-col items-center">
+    
+    <!-- Caixa de Seleção Estilo Figma (Clicável para rolar para baixo) -->
+    <div
+      onclick="scrollToAbout(event)"
+      role="button"
+      tabindex="0"
+      onkeydown="if(event.key==='Enter'||event.key===' ') scrollToAbout(event)"
+      aria-label="Capa do Portfólio de Ricardo Henrique Ribas Ferreira — Clique para explorar"
+      class="figma-frame group cursor-pointer relative w-full max-w-4xl border border-dashed border-zinc-500/75 hover:border-zinc-300 px-6 py-14 sm:px-14 sm:py-20 md:py-24 transition-colors select-none"
+    >
+      <!-- 8 Quadrados Verde-Lima Neon (#CCFF00) nas pontas e meios -->
+      <span class="figma-handle -top-[5px] -left-[5px]"></span>
+      <span class="figma-handle -top-[5px] left-1/2 -translate-x-1/2"></span>
+      <span class="figma-handle -top-[5px] -right-[5px]"></span>
+      <span class="figma-handle top-1/2 -translate-y-1/2 -left-[5px]"></span>
+      <span class="figma-handle top-1/2 -translate-y-1/2 -right-[5px]"></span>
+      <span class="figma-handle -bottom-[5px] -left-[5px]"></span>
+      <span class="figma-handle -bottom-[5px] left-1/2 -translate-x-1/2"></span>
+
+      <!-- Quadrado maior verde-lima neon + Cursor de Seta Grande no canto inferior direito -->
+      <span class="w-4 h-4 bg-neon absolute -bottom-[8px] -right-[8px] shadow-glow-neon z-20"></span>
+      <div class="cursor-neon-anim pointer-events-none absolute -bottom-8 -right-6 sm:-bottom-9 sm:-right-8 z-30">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="drop-shadow-[0_0_12px_rgba(204,255,0,0.65)]">
+          <path d="M4 3L20.5 11.5L13 14L10.5 21.5L4 3Z" fill="#CCFF00" stroke="#070708" stroke-width="1.2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Conteúdo Interno Centralizado da Capa -->
+      <div class="relative max-w-2xl mx-auto">
+        
+        <!-- Subtítulo discreto acima à esquerda ("AI Automation & WhatsApp Agents") -->
+        <p class="text-xs sm:text-sm md:text-base tracking-wide mb-1.5 sm:mb-2 pl-1">
+          <span class="font-bold text-white">AI Automation</span>
+          <span class="font-light text-zinc-400 italic ml-1">&amp; WhatsApp Agents</span>
+        </p>
+
+        <!-- Título Gigante "Portfolio" com brilho e digital/circuito neural no "o" -->
+        <div class="relative flex items-center justify-center sm:justify-start">
+          <h1 class="portfolio-title-glow relative z-10 whitespace-nowrap text-[3rem] min-[400px]:text-[3.5rem] sm:text-[5.6rem] md:text-[7.2rem] font-extrabold tracking-tight leading-none text-white flex items-center">
+            <span>Portf</span>
+            <!-- Letra "o" substituída pelo orbe branco luminoso com impressão digital / circuito -->
+            <span class="relative inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 md:w-[5.2rem] md:h-[5.2rem] mx-0.5 sm:mx-1 rounded-full bg-white text-zinc-900 fingerprint-orb">
+              <svg class="w-8 h-8 sm:w-11 sm:h-11 md:w-14 md:h-14 text-zinc-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/>
+                <path d="M14 13.12c0 2.38 0 6.38-1 8.88"/>
+                <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/>
+                <path d="M2 12a10 10 0 0 1 18-6"/>
+                <path d="M2 16h.01"/>
+                <path d="M21.8 16c.2-2 .131-5.354 0-6"/>
+                <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/>
+                <path d="M8.65 22c.21-.66.45-1.32.57-2"/>
+                <path d="M9 6.8a6 6 0 0 1 9 5.2v2"/>
+              </svg>
+            </span>
+            <span>lio</span>
+          </h1>
+
+          <!-- Pílula oval escura abaixo do "P/o" com borda sutil (exatamente como na imagem) -->
+          <div class="hero-capsule-mask hidden sm:block absolute z-0 -bottom-3.5 -left-6 w-[53%] h-12 md:h-14 rounded-full pointer-events-none"></div>
+        </div>
+
+        <!-- Linha inferior: Nome discreto à esquerda + Pílula com seta diagonal e "2026" à direita -->
+        <div class="mt-6 sm:mt-8 flex flex-wrap items-center justify-between gap-4">
+          <div class="text-xs sm:text-sm font-mono text-zinc-400">
+            <span class="text-neon">●</span> Ricardo Henrique Ribas Ferreira
+          </div>
+
+          <div class="flex items-center gap-2 ml-auto">
+            <span class="w-8 h-8 rounded-full border border-zinc-600 group-hover:border-neon group-hover:text-neon flex items-center justify-center text-zinc-300 transition-colors">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 17L7 7M7 7H16M7 7V16"/>
+              </svg>
+            </span>
+            <span class="px-5 py-1 rounded-full border border-zinc-600 text-xs sm:text-sm font-mono italic text-zinc-200 tracking-wider">
+              2026
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Chamada centralizada abaixo da caixa (equivalente ao "↘ Жми на обложку и листай ниже ↙") -->
+    <a href="#sobre" class="group mt-10 inline-flex items-center gap-3 text-sm sm:text-base font-medium text-zinc-300 hover:text-white transition-colors">
+      <span class="text-zinc-500 group-hover:text-neon transition-transform group-hover:translate-y-0.5">↙</span>
+      <span>Clique na capa e role para baixo</span>
+      <span class="text-zinc-500 group-hover:text-neon transition-transform group-hover:translate-y-0.5">↘</span>
+    </a>
+
+    <!-- Divisória horizontal fina com rótulos discretos nas pontas ("ai & automation" e "2026") -->
+    <div class="w-full mt-12 pt-3 border-t border-zinc-800/90 flex items-center justify-between text-[11px] font-mono text-zinc-500">
+      <span>ai &amp; automation</span>
+      <span class="w-28 h-[1px] bg-zinc-700/80"></span>
+      <span>2026</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SEÇÃO 2: ASSINATURA, SOBRE MIM, CATEGORIAS DE SERVIÇOS & RETRATO P&B
+       (EXATAMENTE COMO NA METADE INFERIOR DA IMAGEM DE REFERÊNCIA)
+  ========================================================= -->
+  <section id="sobre" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 pt-6 pb-16">
+    
+    <!-- Assinatura manuscrita branca no topo esquerdo ("Ricardo Henrique", estilo "Tyapkovv") -->
+    <div data-reveal class="mb-7 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-baseline gap-3">
+        <span class="font-hand font-bold text-3xl sm:text-4xl text-white tracking-wide drop-shadow-[0_0_16px_rgba(255,255,255,0.25)]">
+          Ricardo Henrique
+        </span>
+        <span class="text-[11px] font-mono text-zinc-500 hidden sm:inline">
+          // Ribas Ferreira
+        </span>
+      </div>
+      <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-widest">
+        Soluções Sob Medida para Negócios
+      </span>
+    </div>
+
+    <!-- Grid Principal: Coluna Esquerda (Cards Sobre Mim + Serviços) | Coluna Direita (Retrato P&B + Tecnologias) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      
+      <!-- COLUNA ESQUERDA (7 colunas) -->
+      <div class="lg:col-span-7 space-y-7">
+        
+        <!-- CARD 1: SOBRE MIM (Estilo "ABOUT ME" da imagem) -->
+        <div data-reveal class="ref-card rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-xs font-mono font-bold tracking-widest uppercase text-neon">
+              SOBRE MIM
+            </h2>
+            <span class="text-[11px] font-mono text-zinc-600">DEV • IA &amp; WHATSAPP</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-3.5">
+            Olá! Meu nome é <strong class="text-white font-semibold">Ricardo Henrique Ribas Ferreira</strong>, sou programador especialista em <span class="text-white font-medium">Automação com Inteligência Artificial</span> e <span class="text-white font-medium">Agentes de WhatsApp</span> para negócios que querem escalar com eficiência.
+          </p>
+
+          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed mb-5">
+            Se sua empresa sofre com <strong class="text-zinc-200">perda de leads, demora no atendimento ou tarefas manuais repetitivas</strong> — <span class="text-neon font-semibold">Conte comigo!</span> Projeto ecossistemas inteligentes que atendem, qualificam e agendam clientes <strong class="text-zinc-200">24/7</strong>:
+          </p>
+
+          <!-- 4 Tópicos com ícones (fiel aos 4 itens com ícones da imagem) -->
+          <ul class="space-y-2.5 text-xs sm:text-sm text-zinc-200">
+            <li class="flex items-start gap-2.5">
+              <span class="mt-0.5 text-neon flex-shrink-0"><i class="fas fa-bolt text-xs"></i></span>
+              <span><strong>Agentes de WhatsApp IA:</strong> Atendimento humanizado que entende áudios, imagens e PDFs em segundos.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-0.5 text-zinc-300 flex-shrink-0"><i class="fas fa-link text-xs"></i></span>
+              <span><strong>Automação de Processos &amp; APIs:</strong> Integração total entre WhatsApp, CRM, planilhas e ERPs.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-0.5 text-neon flex-shrink-0"><i class="fas fa-calendar-check text-xs"></i></span>
+              <span><strong>Qualificação &amp; Agendamento:</strong> Filtra leads e marca reuniões ou consultas direto na agenda.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-0.5 text-zinc-300 flex-shrink-0"><i class="fas fa-rocket text-xs"></i></span>
+              <span><strong>Follow-up &amp; Recuperação:</strong> Reengajamento automático de leads inativos e carrinhos abandonados.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CARD 2: CATEGORIAS DE SERVIÇOS (Estilo "КАТЕГОРИИ УСЛУГ" da imagem: 1, 2, 3 na 1ª linha e 4, 5 na 2ª linha) -->
+        <div id="servicos" data-reveal class="ref-card rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="text-xs font-mono font-bold tracking-widest uppercase text-neon">
+              CATEGORIAS DE SERVIÇOS
+            </h2>
+            <span class="text-[11px] font-mono text-zinc-500">Clique no número para detalhar</span>
+          </div>
+
+          <!-- Linha 1: Itens 1, 2, 3 (Números gigantes brancos + pílulas verde-lima neon #CCFF00) -->
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-5">
+            
+            <!-- Serviço 1 -->
+            <button type="button" onclick="selectService(1)" id="srv-pill-1" class="srv-pill-btn group relative inline-flex items-center text-left focus:outline-none">
+              <span class="text-5xl sm:text-[3.4rem] font-black text-white leading-none select-none transition-transform group-hover:scale-105">1</span>
+              <span class="-ml-2 px-3 py-1 rounded-full bg-neon text-black font-bold text-[11px] sm:text-xs shadow-glow-neon group-hover:bg-neonHover transition-all whitespace-nowrap">
+                Agentes WhatsApp IA
+              </span>
+            </button>
+
+            <!-- Serviço 2 -->
+            <button type="button" onclick="selectService(2)" id="srv-pill-2" class="srv-pill-btn group relative inline-flex items-center text-left focus:outline-none">
+              <span class="text-5xl sm:text-[3.4rem] font-black text-white leading-none select-none transition-transform group-hover:scale-105">2</span>
+              <span class="-ml-2 px-3 py-1 rounded-full bg-neon text-black font-bold text-[11px] sm:text-xs shadow-glow-neon group-hover:bg-neonHover transition-all whitespace-nowrap">
+                Automação n8n &amp; Make
+              </span>
+            </button>
+
+            <!-- Serviço 3 -->
+            <button type="button" onclick="selectService(3)" id="srv-pill-3" class="srv-pill-btn group relative inline-flex items-center text-left focus:outline-none">
+              <span class="text-5xl sm:text-[3.4rem] font-black text-white leading-none select-none transition-transform group-hover:scale-105">3</span>
+              <span class="-ml-2 px-3 py-1 rounded-full bg-neon text-black font-bold text-[11px] sm:text-xs shadow-glow-neon group-hover:bg-neonHover transition-all whitespace-nowrap">
+                Integração CRM &amp; APIs
+              </span>
+            </button>
+
+          </div>
+
+          <!-- Linha 2: Itens 4, 5 deslocados suavemente como na imagem de referência -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-5 mt-5 sm:pl-12">
+            
+            <!-- Serviço 4 -->
+            <button type="button" onclick="selectService(4)" id="srv-pill-4" class="srv-pill-btn group relative inline-flex items-center text-left focus:outline-none">
+              <span class="text-5xl sm:text-[3.4rem] font-black text-white leading-none select-none transition-transform group-hover:scale-105">4</span>
+              <span class="-ml-2 px-3 py-1 rounded-full bg-neon text-black font-bold text-[11px] sm:text-xs shadow-glow-neon group-hover:bg-neonHover transition-all whitespace-nowrap">
+                Funis &amp; Agendamento
+              </span>
+            </button>
+
+            <!-- Serviço 5 -->
+            <button type="button" onclick="selectService(5)" id="srv-pill-5" class="srv-pill-btn group relative inline-flex items-center text-left focus:outline-none">
+              <span class="text-5xl sm:text-[3.4rem] font-black text-white leading-none select-none transition-transform group-hover:scale-105">5</span>
+              <span class="-ml-2 px-3 py-1 rounded-full bg-neon text-black font-bold text-[11px] sm:text-xs shadow-glow-neon group-hover:bg-neonHover transition-all whitespace-nowrap">
+                Bots &amp; Sistemas Sob Medida
+              </span>
+            </button>
+
+          </div>
+
+          <!-- Painel discreto e elegante de detalhamento ao clicar em 1..5 -->
+          <div id="service-detail-panel" class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <span id="srv-detail-tag" class="text-[10px] font-mono text-neon uppercase tracking-wider">01 // ATENDIMENTO AUTÔNOMO</span>
+              <h3 id="srv-detail-title" class="text-sm sm:text-base font-bold text-white">Agentes de WhatsApp com Inteligência Artificial</h3>
+              <p id="srv-detail-desc" class="text-xs text-zinc-400 leading-relaxed">
+                Assistentes virtuais treinados com os dados da sua empresa. Respondem texto e áudio, consultam estoque ou agenda em tempo real e escalam para humanos apenas quando necessário.
+              </p>
+            </div>
+            <button type="button" onclick="selectServiceForContact()" class="flex-shrink-0 px-4 py-2 rounded-full bg-white hover:bg-neon text-black font-bold text-xs transition-colors">
+              Solicitar →
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- COLUNA DIREITA (5 colunas): RETRATO P&B COM CAIXA NEON + "TECNOLOGIAS" + STACK VERTICAL -->
+      <div data-reveal class="lg:col-span-5 relative flex flex-col items-center lg:items-end pt-4 lg:pt-2">
+        
+        <!-- Rótulo manuscrito inclinado "TECNOLOGIAS" no canto superior direito (igual ao "SOFTWARES" da imagem) -->
+        <div class="w-full max-w-sm flex justify-end pr-1 mb-2">
+          <span class="font-hand font-bold text-xl sm:text-2xl text-neon tracking-wider -rotate-6 inline-block drop-shadow-[0_0_10px_rgba(204,255,0,0.35)]">
+            TECNOLOGIAS
+          </span>
+        </div>
+
+        <!-- Container do Retrato + Caixa de Seleção Neon + Stack Vertical -->
+        <div class="relative w-full max-w-sm">
+          
+          <!-- Caixa de Seleção Tracejada com 8 Quadrados Verde-Lima Neon (#CCFF00) sobre o retrato -->
+          <div class="figma-frame relative border border-dashed border-neon/80 p-2.5 sm:p-3 bg-zinc-950/50">
+            <!-- 8 Alças Verde-Lima Neon -->
+            <span class="figma-handle -top-[5px] -left-[5px]"></span>
+            <span class="figma-handle -top-[5px] left-1/2 -translate-x-1/2"></span>
+            <span class="figma-handle -top-[5px] -right-[5px]"></span>
+            <span class="figma-handle top-1/2 -translate-y-1/2 -left-[5px]"></span>
+            <span class="figma-handle top-1/2 -translate-y-1/2 -right-[5px]"></span>
+            <span class="figma-handle -bottom-[5px] -left-[5px]"></span>
+            <span class="figma-handle -bottom-[5px] left-1/2 -translate-x-1/2"></span>
+            <span class="figma-handle -bottom-[5px] -right-[5px]"></span>
+
+            <!-- Retrato em Preto e Branco de Alto Contraste -->
+            <div class="relative aspect-[4/4.8] w-full overflow-hidden bg-zinc-900 group">
+              <!-- Espaço reservado: use "Adicionar foto" para colocar o seu retrato -->
+              <div id="photo-placeholder" class="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-zinc-900 to-black">
+                <div class="absolute inset-0 subtle-dot-matrix opacity-80"></div>
+                <span class="relative font-hand font-bold text-8xl sm:text-9xl text-white/90 leading-none drop-shadow-[0_0_24px_rgba(255,255,255,0.2)]">RH</span>
+                <span class="relative mt-3 text-[10px] font-mono text-zinc-500 uppercase tracking-widest">Sua foto aqui</span>
+              </div>
+              <img
+                id="profile-photo"
+                alt="Retrato de Ricardo Henrique Ribas Ferreira"
+                class="hidden w-full h-full object-cover grayscale contrast-125 brightness-95 transition-transform duration-700 group-hover:scale-105"
+              />
+              <!-- Vinheta escura inferior para fundir perfeitamente com o fundo #070708 -->
+              <div class="absolute inset-0 bg-gradient-to-t from-[#070708] via-[#070708]/15 to-transparent"></div>
+
+              <!-- Identificação e botão discreto "Trocar foto" -->
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 z-10">
+                <div>
+                  <p class="text-xs font-bold text-white leading-tight">Ricardo H. R. Ferreira</p>
+                  <p class="text-[10px] font-mono text-neon">AI • WhatsApp • APIs</p>
+                </div>
+                <label for="photo-upload" class="cursor-pointer bg-black/80 hover:bg-neon hover:text-black text-zinc-200 border border-white/20 hover:border-neon text-[11px] font-semibold px-2.5 py-1.5 rounded-lg backdrop-blur-md transition-all flex items-center gap-1.5">
+                  <i class="fas fa-camera text-[10px]"></i>
+                  <span id="photo-btn-label">Adicionar foto</span>
+                </label>
+                <input id="photo-upload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna Vertical de Ícones Quadrados Arredondados da Stack + Seta Curva (igual Figma/Ps/Lr na imagem!) -->
+          <div class="flex sm:flex-col items-center gap-2.5 mt-4 sm:mt-0 sm:absolute sm:-right-5 sm:top-5 z-30 justify-center">
+            
+            <!-- Ícone 1: OpenAI / GPT -->
+            <div class="group relative w-11 h-11 rounded-xl bg-[#141416] border border-white/15 hover:border-neon shadow-2xl flex flex-col items-center justify-center transition-transform hover:-translate-x-1">
+              <span class="text-xs font-black text-white leading-none">AI</span>
+              <span class="text-[8px] font-mono text-neon mt-0.5">GPT</span>
+              <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-14 bg-zinc-950 text-white text-[10px] font-mono px-2.5 py-1 rounded border border-white/15 whitespace-nowrap">
+                OpenAI GPT-4o &amp; Whisper
+              </span>
+            </div>
+
+            <!-- Ícone 2: WhatsApp API -->
+            <div class="group relative w-11 h-11 rounded-xl bg-[#141416] border border-white/15 hover:border-neon shadow-2xl flex flex-col items-center justify-center transition-transform hover:-translate-x-1">
+              <i class="fab fa-whatsapp text-neon text-sm leading-none"></i>
+              <span class="text-[8px] font-mono text-zinc-400 mt-0.5">API</span>
+              <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-14 bg-zinc-950 text-white text-[10px] font-mono px-2.5 py-1 rounded border border-white/15 whitespace-nowrap">
+                WhatsApp Cloud &amp; Evolution
+              </span>
+            </div>
+
+            <!-- Ícone 3: n8n / Fluxos -->
+            <div class="group relative w-11 h-11 rounded-xl bg-[#141416] border border-white/15 hover:border-neon shadow-2xl flex flex-col items-center justify-center transition-transform hover:-translate-x-1">
+              <span class="text-xs font-black text-white leading-none">n8n</span>
+              <span class="text-[8px] font-mono text-zinc-400 mt-0.5">Flow</span>
+              <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-14 bg-zinc-950 text-white text-[10px] font-mono px-2.5 py-1 rounded border border-white/15 whitespace-nowrap">
+                n8n &amp; Make Automations
+              </span>
+            </div>
+
+            <!-- Ícone 4: Python / Node -->
+            <div class="group relative w-11 h-11 rounded-xl bg-[#141416] border border-white/15 hover:border-neon shadow-2xl flex flex-col items-center justify-center transition-transform hover:-translate-x-1">
+              <span class="text-xs font-black text-neon leading-none">Py</span>
+              <span class="text-[8px] font-mono text-zinc-400 mt-0.5">Node</span>
+              <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity absolute right-14 bg-zinc-950 text-white text-[10px] font-mono px-2.5 py-1 rounded border border-white/15 whitespace-nowrap">
+                Python, Node.js &amp; APIs REST
+              </span>
+            </div>
+
+            <!-- Seta curva desenhada em verde-lima neon apontando para o retrato (fiel à seta curva da foto!) -->
+            <svg class="hidden sm:block w-11 h-11 text-neon -ml-4 mt-1 drop-shadow-[0_0_8px_rgba(204,255,0,0.45)]" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M36 6C34 22 24 32 8 34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M14 29L7 34.2L14.5 38.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Divisória horizontal fina com rótulos discretos nas pontas ("projects" e "2026") -->
+    <div class="w-full mt-16 pt-3 border-t border-zinc-800/90 flex items-center justify-between text-[11px] font-mono text-zinc-500">
+      <span>projects</span>
+      <span class="w-28 h-[1px] bg-zinc-700/80"></span>
+      <span>2026</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SEÇÃO 3: PROJETOS REAIS (MESMA ESTÉTICA MONOCROMÁTICA + NEON #CCFF00)
+  ========================================================= -->
+  <section id="projetos" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 py-12 md:py-16">
+    
+    <!-- Cabeçalho + Filtros -->
+    <div data-reveal class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="text-xs font-mono font-bold tracking-widest uppercase text-neon">
+          PROJETOS &amp; ARQUITETURA
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2 tracking-tight">
+          Sistemas reais que <span class="text-neon">escalam operações</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-2 max-w-2xl">
+          Clique em qualquer projeto para inspecionar a arquitetura técnica, integrações de API e resultados obtidos em produção.
+        </p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="flex flex-wrap gap-2">
+        <button type="button" onclick="filterProjects('all')" data-filter="all" class="filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-neon text-black shadow-glow-neon transition-all">
+          Todos (3)
+        </button>
+        <button type="button" onclick="filterProjects('whatsapp')" data-filter="whatsapp" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-zinc-950 text-zinc-300 border border-white/10 hover:border-neon transition-all">
+          Agentes WhatsApp
+        </button>
+        <button type="button" onclick="filterProjects('automacao')" data-filter="automacao" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-zinc-950 text-zinc-300 border border-white/10 hover:border-neon transition-all">
+          Automação &amp; CRM
+        </button>
+      </div>
+    </div>
+
+    <!-- Grid dos 3 Projetos com Borda Tracejada e Alças Neon ao passar o mouse -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      
+      <!-- PROJETO 1 -->
+      <article data-reveal data-category="whatsapp" class="project-card figma-frame ref-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-dashed hover:border-neon/80 transition-all group relative">
+        <span class="figma-handle -top-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -top-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-neon/15 text-neon text-[11px] font-mono font-bold">
+              SAÚDE &amp; CLÍNICAS
+            </span>
+            <span class="text-xs font-mono text-zinc-500">#01</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-white group-hover:text-neon transition-colors">
+            Agente SDR &amp; Agendamento 24/7 para Clínicas
+          </h3>
+          <p class="text-xs sm:text-sm text-zinc-400 mt-2 leading-relaxed">
+            Recepcionista virtual no WhatsApp que transcreve áudios de pacientes, tira dúvidas sobre convênios e marca consultas direto na agenda.
+          </p>
+
+          <!-- Diagrama de Fluxo Limpo -->
+          <div class="mt-5 p-3.5 rounded-xl bg-black/75 border border-white/10 space-y-2.5">
+            <div class="flex items-center justify-between text-[10px] font-mono text-zinc-500 uppercase">
+              <span>Arquitetura do Fluxo</span>
+              <span class="text-neon">● Ativo</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">WhatsApp Áudio</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark"></span></div>
+              <span class="px-2 py-1 rounded bg-neon/15 border border-neon/40 text-neon font-semibold">GPT-4o + Whisper</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Agenda / CRM</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark" style="animation-delay: 0.9s;"></span></div>
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Confirmação</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+          <div>
+            <span class="block text-[10px] font-mono text-zinc-500 uppercase">Impacto Médio</span>
+            <span class="text-sm font-extrabold text-neon">+68% agendamentos</span>
+          </div>
+          <button type="button" onclick="openProjectModal(0)" class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-neon hover:text-black text-xs font-bold text-white border border-white/15 hover:border-neon transition-all">
+            Ver Detalhes →
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJETO 2 -->
+      <article data-reveal data-category="automacao" class="project-card figma-frame ref-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-dashed hover:border-neon/80 transition-all group relative">
+        <span class="figma-handle -top-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -top-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-neon/15 text-neon text-[11px] font-mono font-bold">
+              E-COMMERCE &amp; CHECKOUT
+            </span>
+            <span class="text-xs font-mono text-zinc-500">#02</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-white group-hover:text-neon transition-colors">
+            Recuperação de Carrinho &amp; Pós-Venda Inteligente
+          </h3>
+          <p class="text-xs sm:text-sm text-zinc-400 mt-2 leading-relaxed">
+            Conectado ao checkout (Hotmart, Kiwify, Shopify, Yampi). Ao detectar Pix expirado ou abandono, o Agente inicia conversa e recupera a venda.
+          </p>
+
+          <!-- Diagrama de Fluxo Limpo -->
+          <div class="mt-5 p-3.5 rounded-xl bg-black/75 border border-white/10 space-y-2.5">
+            <div class="flex items-center justify-between text-[10px] font-mono text-zinc-500 uppercase">
+              <span>Arquitetura do Fluxo</span>
+              <span class="text-neon">● Webhook</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Webhook Checkout</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark"></span></div>
+              <span class="px-2 py-1 rounded bg-neon/15 border border-neon/40 text-neon font-semibold">n8n + Agente IA</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Rastreio Auto</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark" style="animation-delay: 0.9s;"></span></div>
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Link Pagamento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+          <div>
+            <span class="block text-[10px] font-mono text-zinc-500 uppercase">Impacto Médio</span>
+            <span class="text-sm font-extrabold text-neon">+34% recuperação</span>
+          </div>
+          <button type="button" onclick="openProjectModal(1)" class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-neon hover:text-black text-xs font-bold text-white border border-white/15 hover:border-neon transition-all">
+            Ver Detalhes →
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJETO 3 -->
+      <article data-reveal data-category="whatsapp automacao" class="project-card figma-frame ref-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-dashed hover:border-neon/80 transition-all group relative">
+        <span class="figma-handle -top-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -top-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -left-[5px] opacity-0 group-hover:opacity-100"></span>
+        <span class="figma-handle -bottom-[5px] -right-[5px] opacity-0 group-hover:opacity-100"></span>
+
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full bg-neon/15 text-neon text-[11px] font-mono font-bold">
+              IMOBILIÁRIAS &amp; B2B
+            </span>
+            <span class="text-xs font-mono text-zinc-500">#03</span>
+          </div>
+
+          <h3 class="text-lg font-bold text-white group-hover:text-neon transition-colors">
+            Qualificador de Leads + Integração Direta ao CRM
+          </h3>
+          <p class="text-xs sm:text-sm text-zinc-400 mt-2 leading-relaxed">
+            SDR virtual que aborda leads de Meta/Google Ads em menos de 4 segundos, filtra orçamento e perfil, e cria o card pronto no Pipefy ou Kommo.
+          </p>
+
+          <!-- Diagrama de Fluxo Limpo -->
+          <div class="mt-5 p-3.5 rounded-xl bg-black/75 border border-white/10 space-y-2.5">
+            <div class="flex items-center justify-between text-[10px] font-mono text-zinc-500 uppercase">
+              <span>Arquitetura do Fluxo</span>
+              <span class="text-neon">● CRM Sync</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Meta/Google Ads</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark"></span></div>
+              <span class="px-2 py-1 rounded bg-neon/15 border border-neon/40 text-neon font-semibold">Triagem IA RAG</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Alerta Equipe</span>
+              <div class="flex-1 h-[2px] bg-white/10 flow-track"><span class="flow-spark" style="animation-delay: 0.9s;"></span></div>
+              <span class="px-2 py-1 rounded bg-zinc-900 border border-white/10 text-zinc-200">Card CRM Pronto</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+          <div>
+            <span class="block text-[10px] font-mono text-zinc-500 uppercase">Tempo de Resposta</span>
+            <span class="text-sm font-extrabold text-neon">&lt; 4 segundos</span>
+          </div>
+          <button type="button" onclick="openProjectModal(2)" class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-neon hover:text-black text-xs font-bold text-white border border-white/15 hover:border-neon transition-all">
+            Ver Detalhes →
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SEÇÃO 4: SIMULADOR INTERATIVO DE AGENTE DE WHATSAPP COM IA
+  ========================================================= -->
+  <section id="simulador" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 py-12 md:py-16">
+    <div data-reveal class="figma-frame relative border border-dashed border-neon/60 p-6 sm:p-10 bg-zinc-950/75">
+      <!-- 8 Alças Verde-Lima Neon -->
+      <span class="figma-handle -top-[5px] -left-[5px]"></span>
+      <span class="figma-handle -top-[5px] left-1/2 -translate-x-1/2"></span>
+      <span class="figma-handle -top-[5px] -right-[5px]"></span>
+      <span class="figma-handle top-1/2 -translate-y-1/2 -left-[5px]"></span>
+      <span class="figma-handle top-1/2 -translate-y-1/2 -right-[5px]"></span>
+      <span class="figma-handle -bottom-[5px] -left-[5px]"></span>
+      <span class="figma-handle -bottom-[5px] left-1/2 -translate-x-1/2"></span>
+      <span class="figma-handle -bottom-[5px] -right-[5px]"></span>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Controles & Telemetria à Esquerda -->
+        <div class="lg:col-span-5 space-y-4">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neon/15 border border-neon/35 text-neon text-xs font-mono font-bold">
+            <span class="w-2 h-2 rounded-full bg-neon animate-ping"></span>
+            DEMONSTRAÇÃO AO VIVO
+          </span>
+
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+            Teste na prática um <span class="text-neon">Agente de WhatsApp</span>
+          </h2>
+
+          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+            Converse com o assistente virtual ao lado para ver como a IA entende o contexto do cliente, responde objeções e agenda ou qualifica sem intervenção humana.
+          </p>
+
+          <!-- Seletor de Cenários -->
+          <div class="pt-1">
+            <p class="text-[11px] font-mono text-zinc-500 uppercase mb-2">Escolha um cenário:</p>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="setBotScenario('clinica')" id="btn-scen-clinica" class="scen-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-neon text-black shadow-glow-neon transition-all">
+                Clínica / Estética
+              </button>
+              <button type="button" onclick="setBotScenario('imobiliaria')" id="btn-scen-imobiliaria" class="scen-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-neon transition-all">
+                Imobiliária
+              </button>
+              <button type="button" onclick="setBotScenario('agencia')" id="btn-scen-agencia" class="scen-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-neon transition-all">
+                Consultoria Ricardo IA
+              </button>
+            </div>
+          </div>
+
+          <!-- Log técnico em tempo real -->
+          <div class="p-3.5 rounded-xl bg-black border border-white/10 font-mono text-[11px] text-zinc-400 space-y-1.5">
+            <div class="flex items-center justify-between text-zinc-500 pb-1.5 border-b border-white/10">
+              <span>WEBHOOK STATUS</span>
+              <span class="text-neon">● ONLINE (142ms)</span>
+            </div>
+            <div id="bot-telemetry" class="text-zinc-300 min-h-[2rem]">
+              Sessão iniciada. Aguardando mensagem...
+            </div>
+          </div>
+        </div>
+
+        <!-- Interface WhatsApp Monocromática + Neon à Direita -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-[#0C0C0E] shadow-2xl max-w-xl mx-auto">
+            
+            <!-- Header WhatsApp -->
+            <div class="bg-[#141417] px-4 py-3 flex items-center justify-between border-b border-white/10">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-neon text-black font-black flex items-center justify-center text-sm shadow-glow-neon">
+                  IA
+                </div>
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <h3 id="chat-bot-name" class="text-sm font-bold text-white">Agente Virtual • Clínica Prime</h3>
+                    <i class="fas fa-check-circle text-neon text-xs"></i>
+                  </div>
+                  <p id="chat-bot-status" class="text-[11px] text-neon">online • respondendo via IA em tempo real</p>
+                </div>
+              </div>
+              <button type="button" onclick="resetChat()" class="text-[11px] font-mono text-zinc-400 hover:text-neon px-2.5 py-1 rounded border border-white/10 hover:border-neon transition-colors">
+                Reiniciar
+              </button>
+            </div>
+
+            <!-- Área de Mensagens -->
+            <div id="chat-messages" class="h-80 overflow-y-auto p-4 space-y-3 bg-[#09090B]">
+              <!-- Mensagens via JS -->
+            </div>
+
+            <!-- Respostas Rápidas -->
+            <div id="quick-replies" class="px-3 py-2 bg-[#111114] border-t border-white/5 flex gap-2 overflow-x-auto">
+              <!-- Chips via JS -->
+            </div>
+
+            <!-- Input -->
+            <form onsubmit="handleChatSubmit(event)" class="p-3 bg-[#141417] flex items-center gap-2 border-t border-white/10">
+              <input
+                id="chat-input"
+                type="text"
+                placeholder="Digite uma mensagem como cliente..."
+                class="flex-1 bg-[#1D1D21] text-white placeholder-zinc-500 text-xs sm:text-sm px-4 py-2.5 rounded-full focus:outline-none focus:ring-1 focus:ring-neon"
+                autocomplete="off"
+              />
+              <button type="submit" aria-label="Enviar mensagem" class="w-10 h-10 rounded-full bg-neon hover:bg-neonHover text-black flex items-center justify-center flex-shrink-0 transition-transform active:scale-95">
+                <i class="fas fa-paper-plane text-xs"></i>
+              </button>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SEÇÃO 5: CONTATO DIRETO WHATSAPP & RODAPÉ MINIMALISTA
+  ========================================================= -->
+  <section id="contato" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 pt-10 pb-16">
+    
+    <div data-reveal class="ref-card rounded-3xl p-6 sm:p-10 md:p-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-6 space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full bg-neon text-black text-xs font-bold">
+            VAMOS AUTOMATIZAR SEU NEGÓCIO
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
+            Pronto para colocar uma IA atendendo no seu WhatsApp?
+          </h2>
+          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+            Preencha os dados ao lado para iniciar seu diagnóstico. Eu, <strong class="text-white">Ricardo Henrique Ribas Ferreira</strong>, analisarei o seu cenário e mostrarei como automatizar seu atendimento e vendas.
+          </p>
+
+          <div class="pt-2 space-y-2 text-xs font-mono text-zinc-300">
+            <div class="flex items-center gap-2">
+              <span class="text-neon">✓</span> Atendimento direto com o programador
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neon">✓</span> Soluções 100% sob medida para sua operação
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-neon">✓</span> Suporte técnico e otimização contínua
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário WhatsApp -->
+        <div class="lg:col-span-6">
+          <form onsubmit="sendToWhatsApp(event)" class="space-y-4 bg-black/70 border border-white/10 p-6 rounded-2xl">
+            <div>
+              <label for="lead-name" class="block text-[11px] font-mono text-zinc-400 uppercase mb-1.5">Seu Nome</label>
+              <input id="lead-name" type="text" required placeholder="Ex: João Silva" class="w-full bg-zinc-900/90 border border-white/10 focus:border-neon rounded-xl px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="lead-business" class="block text-[11px] font-mono text-zinc-400 uppercase mb-1.5">Ramo da Empresa</label>
+                <input id="lead-business" type="text" required placeholder="Ex: Clínica, Imobiliária..." class="w-full bg-zinc-900/90 border border-white/10 focus:border-neon rounded-xl px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none" />
+              </div>
+              <div>
+                <label for="lead-service" class="block text-[11px] font-mono text-zinc-400 uppercase mb-1.5">Serviço Desejado</label>
+                <select id="lead-service" class="w-full bg-zinc-900/90 border border-white/10 focus:border-neon rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none">
+                  <option value="Agentes WhatsApp IA">1. Agentes WhatsApp IA</option>
+                  <option value="Automação n8n & Make">2. Automação n8n &amp; Make</option>
+                  <option value="Integração CRM & APIs">3. Integração CRM &amp; APIs</option>
+                  <option value="Funis & Agendamento">4. Funis &amp; Agendamento</option>
+                  <option value="Bots & Sistemas Sob Medida">5. Bots &amp; Sistemas Sob Medida</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="lead-goal" class="block text-[11px] font-mono text-zinc-400 uppercase mb-1.5">Desafio Atual (Opcional)</label>
+              <textarea id="lead-goal" rows="2" placeholder="Conte brevemente o que gostaria de automatizar..." class="w-full bg-zinc-900/90 border border-white/10 focus:border-neon rounded-xl px-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-neon hover:bg-neonHover text-black font-extrabold text-sm shadow-glow-neon transition-all flex items-center justify-center gap-2 cursor-pointer">
+              <span>Solicitar Diagnóstico no WhatsApp</span>
+              <span>↗</span>
+            </button>
+
+            <p id="form-feedback" class="hidden text-center text-xs text-neon font-mono pt-1"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Rodapé minimalista com "automation & ai" e "2026" fiel às divisórias da foto -->
+    <footer class="mt-14 pt-3 border-t border-zinc-800/90 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-zinc-500">
+      <span>automation &amp; ai</span>
+      <span class="text-zinc-400">Ricardo Henrique Ribas Ferreira</span>
+      <span>2026</span>
+    </footer>
+  </section>
+
+  <!-- =========================================================
+       MODAL DE INSPEÇÃO TÉCNICA DOS PROJETOS
+  ========================================================= -->
+  <div id="project-modal" onclick="if(event.target.id==='project-modal') closeProjectModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
+    <div id="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="ref-card max-w-2xl w-full max-h-[90vh] overflow-y-auto rounded-2xl p-6 sm:p-8 relative border border-neon/45 transform transition-all duration-200 scale-95 opacity-0">
+      <button type="button" onclick="closeProjectModal()" aria-label="Fechar modal" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-zinc-900 hover:bg-neon hover:text-black text-zinc-300 border border-white/10 flex items-center justify-center transition-colors">
+        ✕
+      </button>
+
+      <span id="modal-tag" class="px-3 py-1 rounded-full bg-neon/15 text-neon text-xs font-mono font-bold">CATEGORIA</span>
+      <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-white mt-3 pr-8">Título do Projeto</h3>
+
+      <div class="mt-5 space-y-4 text-sm">
+        <div class="p-4 rounded-xl bg-black/70 border border-white/10">
+          <h4 class="text-[11px] font-mono text-zinc-400 uppercase mb-1">O Problema do Negócio</h4>
+          <p id="modal-problem" class="text-zinc-200 leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-black/70 border border-white/10">
+          <h4 class="text-[11px] font-mono text-neon uppercase mb-1">A Solução Programada</h4>
+          <p id="modal-solution" class="text-zinc-200 leading-relaxed"></p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-white/10">
+            <span class="block text-[10px] font-mono text-zinc-500 uppercase">Stack Utilizada</span>
+            <span id="modal-stack" class="text-xs font-bold text-white mt-1 block"></span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-neon/10 border border-neon/35">
+            <span class="block text-[10px] font-mono text-neon uppercase">Resultado Obtido</span>
+            <span id="modal-result" class="text-xs font-bold text-white mt-1 block"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" onclick="closeProjectModal()" class="px-4 py-2 rounded-xl border border-white/15 text-xs font-semibold text-zinc-300 hover:text-white">
+          Fechar
+        </button>
+        <a href="#contato" onclick="closeProjectModal()" class="px-5 py-2 rounded-xl bg-neon hover:bg-neonHover text-black text-xs font-bold">
+          Quero um projeto assim →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: TODAS AS INTERAÇÕES PRESERVADAS E OTIMIZADAS
+  ========================================================= -->
+  <script>
+    // 1. Clique na Capa rola suavemente para "Sobre Mim & Serviços"
+    function scrollToAbout(event) {
+      if (event) event.preventDefault();
+      const target = document.getElementById('sobre');
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // 2. Categorias de Serviços (1 a 5)
+    const servicesData = {
+      1: {
+        tag: '01 // ATENDIMENTO AUTÔNOMO',
+        title: 'Agentes de WhatsApp com Inteligência Artificial',
+        desc: 'Assistentes virtuais treinados com os dados da sua empresa. Respondem texto e áudio, consultam estoque ou agenda em tempo real e escalam para humanos apenas quando necessário.',
+        selectValue: 'Agentes WhatsApp IA'
+      },
+      2: {
+        tag: '02 // ORQUESTRAÇÃO DE FLUXOS',
+        title: 'Automação de Processos (n8n & Make)',
+        desc: 'Elimine tarefas manuais repetitivas. Conecto suas ferramentas para que propostas, cobranças, notificações e relatórios rodem 100% no piloto automático.',
+        selectValue: 'Automação n8n & Make'
+      },
+      3: {
+        tag: '03 // ECOSSISTEMA CONECTADO',
+        title: 'Integração CRM & APIs',
+        desc: 'Sincronização instantânea entre WhatsApp e Kommo, Pipefy, HubSpot, RD Station ou sistemas próprios via APIs REST e Webhooks seguros.',
+        selectValue: 'Integração CRM & APIs'
+      },
+      4: {
+        tag: '04 // CONVERSÃO PREVISÍVEL',
+        title: 'Funis de Vendas & Agendamento Automático',
+        desc: 'Qualificação imediata de leads vindos de anúncios, confirmação automática de reuniões e lembretes inteligentes que reduzem faltas.',
+        selectValue: 'Funis & Agendamento'
+      },
+      5: {
+        tag: '05 // ENGENHARIA SOB MEDIDA',
+        title: 'Bots & Sistemas Sob Medida (Python / Node.js)',
+        desc: 'Desenvolvimento de painéis administrativos, leitores inteligentes de documentos/PDFs com IA e microsserviços dedicados para regras específicas do seu negócio.',
+        selectValue: 'Bots & Sistemas Sob Medida'
+      }
+    };
+
+    let selectedServiceId = 1;
+
+    function selectService(id) {
+      const item = servicesData[id];
+      if (!item) return;
+      selectedServiceId = id;
+
+      document.querySelectorAll('.srv-pill-btn').forEach(btn => {
+        const pill = btn.querySelector('span:last-child');
+        if (btn.id === `srv-pill-${id}`) {
+          pill.classList.add('ring-2', 'ring-white', 'scale-105');
+        } else {
+          pill.classList.remove('ring-2', 'ring-white', 'scale-105');
+        }
+      });
+
+      const panel = document.getElementById('service-detail-panel');
+      panel.classList.remove('animate-fade-slide');
+      void panel.offsetWidth;
+      panel.classList.add('animate-fade-slide');
+
+      document.getElementById('srv-detail-tag').textContent = item.tag;
+      document.getElementById('srv-detail-title').textContent = item.title;
+      document.getElementById('srv-detail-desc').textContent = item.desc;
+    }
+
+    function selectServiceForContact() {
+      const item = servicesData[selectedServiceId];
+      const selectEl = document.getElementById('lead-service');
+      if (item && selectEl) {
+        selectEl.value = item.selectValue;
+      }
+      document.getElementById('contato').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('lead-name').focus(), 550);
+    }
+
+    // 3. Upload Local da Foto do Retrato P&B
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.getElementById('profile-photo');
+        img.src = e.target.result;
+        img.classList.remove('hidden');
+        document.getElementById('photo-placeholder').classList.add('hidden');
+        document.getElementById('photo-btn-label').textContent = 'Trocar foto';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // 4. Filtro de Projetos
+    function filterProjects(category) {
+      const cards = document.querySelectorAll('.project-card');
+      const buttons = document.querySelectorAll('.filter-btn');
+
+      buttons.forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-zinc-950', 'text-zinc-300', 'border', 'border-white/10');
+          btn.classList.add('bg-neon', 'text-black', 'font-bold', 'shadow-glow-neon');
+        } else {
+          btn.classList.remove('bg-neon', 'text-black', 'font-bold', 'shadow-glow-neon');
+          btn.classList.add('bg-zinc-950', 'text-zinc-300', 'border', 'border-white/10');
+        }
+      });
+
+      cards.forEach(card => {
+        const cats = card.dataset.category;
+        if (category === 'all' || cats.includes(category)) {
+          card.style.display = 'flex';
+          card.classList.remove('animate-fade-slide');
+          void card.offsetWidth;
+          card.classList.add('animate-fade-slide');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // 5. Modal de Inspeção Técnica dos Projetos
+    const projectsDetails = [
+      {
+        tag: 'SAÚDE & CLÍNICAS',
+        title: 'Agente SDR & Agendamento 24/7 para Clínicas',
+        problem: 'A recepção demorava até 3 horas para responder mensagens no WhatsApp e não atendia à noite ou fins de semana, fazendo pacientes fecharem com concorrentes.',
+        solution: 'Desenvolvi um Agente de IA integrado ao WhatsApp e à agenda da clínica. Ele transcreve áudios, responde dúvidas sobre procedimentos e valores, verifica horários livres e agenda automaticamente com lembrete 24h antes.',
+        stack: 'WhatsApp API + OpenAI GPT-4o + Whisper + n8n + Google Calendar',
+        result: '+68% de agendamentos concluídos e redução de 45% nas faltas.'
+      },
+      {
+        tag: 'E-COMMERCE & CHECKOUT',
+        title: 'Recuperação de Carrinho & Pós-Venda Inteligente',
+        problem: 'Alta taxa de boletos/Pix gerados sem pagamento e equipe sobrecarregada respondendo perguntas repetitivas sobre código de rastreio.',
+        solution: 'Criei um fluxo automatizado via Webhooks que aciona um Agente humanizado no WhatsApp 10 minutos após o abandono, tira dúvidas sobre o produto e envia o link direto. Também consulta APIs de transportadoras para informar o status do pedido.',
+        stack: 'n8n + Node.js + Webhooks Checkout + OpenAI + API Transportadoras',
+        result: '+34% de recuperação em checkouts abandonados no primeiro mês.'
+      },
+      {
+        tag: 'IMOBILIÁRIAS & B2B',
+        title: 'Qualificador de Leads + Integração Direta ao CRM',
+        problem: 'Leads caros vindos de campanhas no Instagram e Google esfriavam antes de um corretor entrar em contato, além de falta de registro no CRM.',
+        solution: 'Implementei um SDR Virtual que aborda o lead em menos de 4 segundos, identifica faixa de investimento, bairro de interesse e forma de pagamento, enviando imóveis compatíveis e registrando o card completo no CRM para o corretor fechar.',
+        stack: 'Evolution API + RAG Base Imóveis + Python + Kommo/Pipefy CRM',
+        result: 'Tempo de primeira resposta reduzido de 40min para 3.8 segundos.'
+      }
+    ];
+
+    function openProjectModal(index) {
+      const p = projectsDetails[index];
+      if (!p) return;
+
+      document.getElementById('modal-tag').textContent = p.tag;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-problem').textContent = p.problem;
+      document.getElementById('modal-solution').textContent = p.solution;
+      document.getElementById('modal-stack').textContent = p.stack;
+      document.getElementById('modal-result').textContent = p.result;
+
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      requestAnimationFrame(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      });
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      card.classList.add('scale-95', 'opacity-0');
+      card.classList.remove('scale-100', 'opacity-100');
+      document.body.style.overflow = '';
+
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 180);
+    }
+
+    // 6. Simulador Interativo de Agente de WhatsApp com IA
+    let currentScenario = 'clinica';
+    let replyTimeout = null;
+
+    const scenarios = {
+      clinica: {
+        name: 'Agente Virtual • Clínica Prime',
+        welcome: 'Olá! Sou a assistente virtual da Clínica Prime. Posso te ajudar com informações sobre procedimentos, valores ou agendar sua avaliação. Como posso te ajudar hoje?',
+        chips: ['Quero agendar uma avaliação', 'Quais horários têm amanhã?', 'Aceitam convênio?'],
+        replies: [
+          {
+            keys: ['agendar', 'avaliação', 'marcar', 'consulta'],
+            text: 'Perfeito! Temos horários disponíveis amanhã às 10:30 ou às 15:00 com nossa especialista. Qual desses horários fica melhor para você?',
+            log: 'Intent: AGENDAMENTO → Consultando API Google Calendar...'
+          },
+          {
+            keys: ['horário', 'amanhã', '10:30', '15:00', 'tarde', 'manhã'],
+            text: 'Excelente escolha! Já pré-reservei seu horário e enviei a confirmação no seu WhatsApp junto com a localização da clínica.',
+            log: 'Action: CREATE_EVENT → Horário bloqueado na agenda com sucesso.'
+          },
+          {
+            keys: ['convênio', 'plano', 'preço', 'valor'],
+            text: 'Trabalhamos com reembolso assistido para os principais convênios e condições especiais na primeira avaliação. Deseja verificar um horário esta semana?',
+            log: 'RAG Query: Base de conhecimento "Convênios & Valores" consultada.'
+          }
+        ],
+        fallback: 'Entendi! Já registrei sua dúvida no sistema e posso agendar uma avaliação rápida ou chamar um especialista humano. Deseja ver os horários livres?'
+      },
+      imobiliaria: {
+        name: 'Agente SDR • Ribas Imóveis',
+        welcome: 'Olá! Bem-vindo à Ribas Imóveis. Você está buscando imóvel para morar ou investir? Me diga a região ou número de quartos que eu filtro as melhores opções!',
+        chips: ['Apartamento 2 quartos', 'Quero investir até 500k', 'Agendar visita'],
+        replies: [
+          {
+            keys: ['quarto', 'apartamento', 'casa', 'morar'],
+            text: 'Ótimo! Encontrei 3 opções de 2 quartos com suíte e varanda gourmet prontos para morar na região central. Qual faixa de investimento você pretende trabalhar?',
+            log: 'Filter: 2_QUARTOS → 3 imóveis encontrados no catálogo XML.'
+          },
+          {
+            keys: ['investir', '500', 'valor', 'preço'],
+            text: 'Para investimento nessa faixa temos unidades na planta com alta valorização e fluxo facilitado. Já enviei o card qualificado para nosso especialista. Quer agendar uma visita?',
+            log: 'CRM Sync: Lead qualificado enviado ao Pipefy/Kommo.'
+          },
+          {
+            keys: ['visita', 'agendar', 'conhecer'],
+            text: 'Combinado! Nosso corretor já recebeu seu perfil e reservou a visita para sábado às 10h. Te envio o endereço completo por aqui!',
+            log: 'Webhook: Notificação enviada ao corretor responsável.'
+          }
+        ],
+        fallback: 'Perfeito! Anotei sua preferência no nosso CRM. Você prefere receber o catálogo em PDF aqui no WhatsApp ou agendar uma conversa rápida?'
+      },
+      agencia: {
+        name: 'Agente IA • Ricardo Henrique Dev',
+        welcome: 'Fala! Aqui é o Agente Oficial do programador Ricardo Henrique. Quer saber como colocar uma IA atendendo no WhatsApp da sua empresa 24h por dia?',
+        chips: ['Como funciona para minha empresa?', 'Qual o prazo de entrega?', 'Quero um orçamento'],
+        replies: [
+          {
+            keys: ['funciona', 'empresa', 'como'],
+            text: 'O Ricardo cria um Agente treinado exclusivamente com os dados do seu negócio, conectado ao seu WhatsApp e CRM. Ele responde em segundos, entende áudios e agenda clientes sozinho!',
+            log: 'Pipeline: Apresentação da arquitetura B2B concluída.'
+          },
+          {
+            keys: ['prazo', 'tempo', 'demora'],
+            text: 'Projetos de Agentes de WhatsApp e automações são entregues e validados em média entre 7 e 15 dias úteis, já prontos para escalar seu atendimento.',
+            log: 'Info: SLA de implementação consultado.'
+          },
+          {
+            keys: ['orçamento', 'valor', 'preço', 'contratar'],
+            text: 'Show! Preencha o formulário logo abaixo ou me diga qual é o ramo da sua empresa para o Ricardo montar uma proposta sob medida!',
+            log: 'Lead Score: ALTA INTENÇÃO DE COMPRA detectada.'
+          }
+        ],
+        fallback: 'Boa pergunta! O Ricardo desenvolve soluções sob medida com n8n, OpenAI e WhatsApp API. Qual é o maior gargalo hoje no atendimento da sua empresa?'
+      }
+    };
+
+    function setBotScenario(scenKey) {
+      currentScenario = scenKey;
+      document.querySelectorAll('.scen-btn').forEach(btn => {
+        btn.classList.remove('bg-neon', 'text-black', 'font-bold', 'shadow-glow-neon');
+        btn.classList.add('bg-zinc-900', 'text-zinc-300', 'border', 'border-white/10');
+      });
+      const activeBtn = document.getElementById('btn-scen-' + scenKey);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-zinc-900', 'text-zinc-300', 'border', 'border-white/10');
+        activeBtn.classList.add('bg-neon', 'text-black', 'font-bold', 'shadow-glow-neon');
+      }
+      resetChat();
+    }
+
+    function appendMessage(sender, text) {
+      const container = document.getElementById('chat-messages');
+      const wrapper = document.createElement('div');
+      wrapper.className = (sender === 'user' ? 'flex justify-end' : 'flex justify-start') + ' chat-pop';
+
+      const bubble = document.createElement('div');
+      bubble.className = sender === 'user'
+        ? 'max-w-[82%] rounded-2xl rounded-tr-sm bg-neon text-black font-medium px-3.5 py-2 text-xs sm:text-sm shadow'
+        : 'max-w-[85%] rounded-2xl rounded-tl-sm bg-[#18181C] text-zinc-100 px-3.5 py-2 text-xs sm:text-sm shadow border border-white/10';
+
+      const p = document.createElement('p');
+      p.className = 'leading-relaxed';
+      p.textContent = text;
+
+      const timeSpan = document.createElement('span');
+      timeSpan.className = 'block text-[10px] text-right opacity-65 mt-1 font-mono';
+      timeSpan.textContent = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+
+      bubble.appendChild(p);
+      bubble.appendChild(timeSpan);
+      wrapper.appendChild(bubble);
+      container.appendChild(wrapper);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function showTyping() {
+      removeTyping();
+      const container = document.getElementById('chat-messages');
+      const wrapper = document.createElement('div');
+      wrapper.id = 'typing-indicator';
+      wrapper.className = 'flex justify-start chat-pop';
+      wrapper.innerHTML = `
+        <div class="rounded-2xl rounded-tl-sm bg-[#18181C] px-4 py-3 border border-white/10 flex items-center gap-1.5">
+          <span class="typing-dot w-1.5 h-1.5 rounded-full bg-neon inline-block"></span>
+          <span class="typing-dot w-1.5 h-1.5 rounded-full bg-neon inline-block"></span>
+          <span class="typing-dot w-1.5 h-1.5 rounded-full bg-neon inline-block"></span>
+        </div>
+      `;
+      container.appendChild(wrapper);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function removeTyping() {
+      const el = document.getElementById('typing-indicator');
+      if (el) el.remove();
+    }
+
+    function resetChat() {
+      if (replyTimeout) clearTimeout(replyTimeout);
+      const scen = scenarios[currentScenario];
+      document.getElementById('chat-bot-name').textContent = scen.name;
+      document.getElementById('chat-bot-status').textContent = 'online • respondendo via IA em tempo real';
+      document.getElementById('chat-messages').innerHTML = '';
+      document.getElementById('bot-telemetry').textContent = 'Sessão iniciada. Aguardando mensagem...';
+
+      appendMessage('bot', scen.welcome);
+
+      const chipsContainer = document.getElementById('quick-replies');
+      chipsContainer.innerHTML = '';
+      scen.chips.forEach(chipText => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'flex-shrink-0 text-[11px] bg-zinc-900 hover:bg-neon hover:text-black text-zinc-200 px-3 py-1 rounded-full border border-white/10 hover:border-neon transition-colors';
+        btn.textContent = chipText;
+        btn.onclick = () => processUserMessage(chipText);
+        chipsContainer.appendChild(btn);
+      });
+    }
+
+    function handleChatSubmit(event) {
+      event.preventDefault();
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = '';
+      processUserMessage(text);
+    }
+
+    function processUserMessage(text) {
+      if (replyTimeout) clearTimeout(replyTimeout);
+      appendMessage('user', text);
+
+      const statusEl = document.getElementById('chat-bot-status');
+      const telemetryEl = document.getElementById('bot-telemetry');
+
+      statusEl.textContent = 'digitando...';
+      telemetryEl.textContent = 'Processando LLM + Contexto RAG...';
+      showTyping();
+
+      replyTimeout = setTimeout(() => {
+        removeTyping();
+        const scen = scenarios[currentScenario];
+        const lower = text.toLowerCase();
+        const matched = scen.replies.find(r => r.keys.some(k => lower.includes(k)));
+
+        const responseText = matched ? matched.text : scen.fallback;
+        const logText = matched ? matched.log : 'LLM Response gerada com sucesso (240 tokens).';
+
+        appendMessage('bot', responseText);
+        statusEl.textContent = 'online • respondendo via IA em tempo real';
+        telemetryEl.innerHTML = `<span class="text-neon">✓</span> ${logText}`;
+      }, 650);
+    }
+
+    // 7. Envio do Formulário Direto para WhatsApp
+    // Coloque seu número com DDI+DDD, só dígitos (ex.: '5541999999999'). Vazio = o visitante escolhe o contato.
+    const WHATSAPP_NUMBER = '5541991719832';
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById('lead-name').value.trim();
+      const business = document.getElementById('lead-business').value.trim();
+      const service = document.getElementById('lead-service').value;
+      const goal = document.getElementById('lead-goal').value.trim();
+
+      const msg = `Olá Ricardo! Meu nome é *${name}* (Empresa: *${business}*). Vi seu portfólio e tenho interesse em *${service}*. ${goal ? 'Desafio: ' + goal : ''}`;
+      const encoded = encodeURIComponent(msg);
+
+      const feedback = document.getElementById('form-feedback');
+      feedback.textContent = 'Abrindo WhatsApp com sua solicitação formatada...';
+      feedback.classList.remove('hidden');
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener');
+    }
+
+    // 8. Scroll Reveal sutil + Tecla Escape para Modal
+    function initReveal() {
+      const items = document.querySelectorAll('[data-reveal]');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const obs = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      items.forEach(el => obs.observe(el));
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const modal = document.getElementById('project-modal');
+        if (!modal.classList.contains('hidden')) closeProjectModal();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      resetChat();
+      initReveal();
+      selectService(1);
+    });
+  </script>
+</body>
+</html>
